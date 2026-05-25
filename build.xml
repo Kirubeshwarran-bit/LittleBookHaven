@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- NetBeans-generated build script for LittleBookHaven -->
+<project name="LittleBookHaven" default="default" basedir=".">
+    <description>Builds, tests, and runs the project LittleBookHaven.</description>
+    <import file="${netbeans.home}/../java/ant/nbproject/build-impl.xml"/>
+</project>
